@@ -1,10 +1,20 @@
 ﻿# GuruFix Local Site
 
-Это минимальная структура сайта на PHP, готовая для разработки.
+Минимальная структура PHP-сайта для разработки с Docker, Git workflow и автоматизированным deploy.
 
-## Как запустить
+## Быстрый старт
 
-1. Убедитесь, что установлен Docker и Docker Compose.
+→ **[Читай QUICK_START.md в папке `docs/`](docs/QUICK_START.md)**
+
+Там пошаговые инструкции для:
+- Добавления Git remote
+- Установки Docker
+- Настройки сервера
+- Подключения CI/CD
+
+## Как запустить локально
+
+1. Убедитесь, что установлен Docker Desktop (Windows) или Docker Engine (Linux)
 2. В корне проекта выполните:
 
 ```bash
@@ -15,6 +25,12 @@ docker compose up -d --build
 
 ```text
 http://localhost:8080
+```
+
+4. Для остановки:
+
+```bash
+docker compose down
 ```
 
 ## Структура
