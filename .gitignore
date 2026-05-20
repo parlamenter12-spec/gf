@@ -1,0 +1,16 @@
+.env
+node_modules/
+vendor/
+storage/logs/
+storage/cache/
+storage/framework/
+*.sqlite
+*.log
+.DS_Store
+.idea/
+.vscode/
+.env.*
+public/hot
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
