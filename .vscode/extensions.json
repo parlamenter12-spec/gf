@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "eamodio.gitlens",
+    "bmewburn.vscode-intelephense-client",
+    "usernamehw.errorlens",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "EditorConfig.EditorConfig",
+    "mikestead.dotenv",
+    "ms-vscode-remote.remote-ssh"
+  ]
+}
