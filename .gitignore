@@ -10,6 +10,7 @@ storage/framework/
 .idea/
 .vscode/
 .env.*
+!.env.example
 public/hot
 npm-debug.log*
 yarn-debug.log*
