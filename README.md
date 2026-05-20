@@ -34,12 +34,26 @@ http://localhost:8080
 - Стабильный код попадает в `main`
 - Работайте через небольшие коммиты и проверяйте изменения перед мерджем
 - Не коммитьте реальные секреты в `.env`
+- Ветки уже созданы: `dev` и `main`
+
+## VS Code
+
+Рекомендуемые расширения находятся в `.vscode/extensions.json`:
+
+- GitLens
+- PHP Intelephense
+- Error Lens
+- ESLint
+- Prettier
+- EditorConfig
+- DotENV
+- Remote - SSH
 
 ## CI/CD
 
-Проект уже содержит GitHub Actions workflow: `.github/workflows/ci-cd.yml`
+Проект содержит GitHub Actions workflow: `.github/workflows/ci-cd.yml`
 
-Это делает:
+Это выполняет:
 
 - PHP синтаксис-проверку на `dev` и `main`
 - проверку `docker compose` конфигурации
@@ -66,6 +80,32 @@ http://localhost:8080
 
 ```bash
 DEPLOY_USER=ubuntu DEPLOY_HOST=192.168.0.50 DEPLOY_PATH=/var/www/gurufix-prod ./scripts/deploy.sh
+```
+
+## Бэкап
+
+Добавлен `scripts/backup.sh` для Linux-сервера и `scripts/backup.ps1` для Windows.
+
+Пример запуска Linux-скрипта:
+
+```bash
+./scripts/backup.sh
+```
+
+Пример PowerShell-скрипта:
+
+```powershell
+./scripts/backup.ps1
+```
+
+## Установка Docker
+
+На этой машине `docker` пока не найден, поэтому локальный запуск `docker compose up` не выполняется.
+
+Установите Docker Desktop на Windows или Docker Engine на Linux и повторите запуск:
+
+```bash
+docker compose up -d --build
 ```
 
 ## Напоминание
